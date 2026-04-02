@@ -1,0 +1,16 @@
+configuration {
+    font: "FiraCode Nerd Font 11";
+    modi: "drun";
+    show-icons: true;
+}
+
+* {
+    background: #2E3440;
+    background-alt: #3B4252;
+    foreground: #D8DEE9;
+    selected-background: #5E81AC;
+    selected-foreground: #ECEFF4;
+    border-color: #4C566A;
+}
+
+@theme "/usr/share/rofi/themes/gruvbox-dark-hard.rasi"
